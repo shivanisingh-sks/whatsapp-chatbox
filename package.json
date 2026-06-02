@@ -1,0 +1,16 @@
+{
+  "name": "gopal-exim-whatsapp-bot",
+  "version": "2.0.0",
+  "description": "Gopal Exim AI WhatsApp Export Assistant — Priya Bot with multilingual support, voice handling, FAQ menu, and analytics",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
