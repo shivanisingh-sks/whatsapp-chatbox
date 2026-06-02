@@ -33,17 +33,6 @@ English • Hindi • Arabic • French • Spanish • Chinese • Bengali • 
 
 ---
 
-## 📋 Environment Variables
-
-Set these in your Render.com dashboard:
-
-| Variable | Value |
-|---|---|
-| `VERIFY_TOKEN` | `gopalexim2024` |
-| `WHATSAPP_TOKEN` | Your Meta permanent access token |
-| `PHONE_NUMBER_ID` | Your Meta phone number ID |
-| `ANTHROPIC_API_KEY` | From console.anthropic.com |
-| `STATS_SECRET` | Your secret key for `/stats` endpoint (default: `gopalstats2024`) |
 
 ---
 
@@ -51,7 +40,7 @@ Set these in your Render.com dashboard:
 
 Visit your stats at:
 ```
-https://your-bot-url.onrender.com/stats?key=gopalstats2024
+https://whatsapp-chatbox-ptjh.onrender.com/
 ```
 
 Returns:
